@@ -1,2 +1,2 @@
 
-# Visual Board
+# Visual Board (version 1.0 beta 1)
