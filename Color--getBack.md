@@ -1,3 +1,0 @@
-`getBack()`
-
-get back color
