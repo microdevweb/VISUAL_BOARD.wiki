@@ -7,6 +7,7 @@
 * [GradientColor](https://github.com/microdevweb/VISUAL_BOARD/wiki/GradientColor)
 * [Colors](https://github.com/microdevweb/VISUAL_BOARD/wiki/Colors)
 * [Title](https://github.com/microdevweb/VISUAL_BOARD/wiki/Title)
+* [Icon](https://github.com/microdevweb/VISUAL_BOARD/wiki/Icon)
 * [Link](https://github.com/microdevweb/VISUAL_BOARD/wiki/Link)
 * [Margins](https://github.com/microdevweb/VISUAL_BOARD/wiki/Margins)
 * Children of Form
