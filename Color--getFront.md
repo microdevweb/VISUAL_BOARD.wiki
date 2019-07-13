@@ -1,3 +1,0 @@
-`getFront()`
-
-get front color
