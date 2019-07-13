@@ -1,16 +1,16 @@
 
-# Visual Board (version 1.0 beta 1)
+# Visual Board (version 1.0 beta 2)
 
 ## Classes
-* Boars
-* Grid
-* GradientColor
-* Colors
-* Title
-* Link
-* Margins
+* [Boars](https://github.com/microdevweb/VISUAL_BOARD/wiki/Boars)
+* [Grid](https://github.com/microdevweb/VISUAL_BOARD/wiki/Grid)
+* [GradientColor](https://github.com/microdevweb/VISUAL_BOARD/wiki/GradientColor)
+* [Colors](https://github.com/microdevweb/VISUAL_BOARD/wiki/Colors)
+* [Title](https://github.com/microdevweb/VISUAL_BOARD/wiki/Title)
+* [Link](https://github.com/microdevweb/VISUAL_BOARD/wiki/Link)
+* [Margins](https://github.com/microdevweb/VISUAL_BOARD/wiki/Margins)
 * Children of Form
-    * Box
+    * [Box](https://github.com/microdevweb/VISUAL_BOARD/wiki/Box)
 * Children of Content
-    * InputIcon
-    * OutputIcon
+    * [InputIcon](https://github.com/microdevweb/VISUAL_BOARD/wiki/InputIcon)
+    * [OutputIcon](https://github.com/microdevweb/VISUAL_BOARD/wiki/OutputIcon)
