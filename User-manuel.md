@@ -1,5 +1,5 @@
 
-# Visual Board (version 1.0 beta 2)
+# Visual Board (version 1.0 beta 3)
 
 ## Classes
 * [Boars](https://github.com/microdevweb/VISUAL_BOARD/wiki/Boars)
@@ -12,6 +12,7 @@
 * [Margins](https://github.com/microdevweb/VISUAL_BOARD/wiki/Margins)
 * Children of Form
     * [Box](https://github.com/microdevweb/VISUAL_BOARD/wiki/Box)
+    * [Triangle](https://github.com/microdevweb/VISUAL_BOARD/wiki/Triangle)
 * Children of Content
     * [InputIcon](https://github.com/microdevweb/VISUAL_BOARD/wiki/InputIcon)
     * [OutputIcon](https://github.com/microdevweb/VISUAL_BOARD/wiki/OutputIcon)
